@@ -41,7 +41,7 @@ h1,h2,h3,h4{
 
 p{margin:0;}
 a{color:inherit;}
-img{max-width:100%;display:block;}
+img{max-width:100%;height:auto;display:block;}
 
 .skip-link{
   position:absolute;
@@ -592,6 +592,7 @@ footer.site-footer{
 }
 .team-card img{
   width:100%;
+  height:auto;
   aspect-ratio:4 / 5;
   object-fit:cover;
   object-position:center top;
