@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://antherlink.vercel.app/sitemap.xml
+Sitemap: https://antherlink.tech/sitemap.xml

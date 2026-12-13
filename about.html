@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- Google tag (gtag.js) -->
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GYSR21LCXF"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -12,24 +14,22 @@
   gtag('config', 'G-GYSR21LCXF');
 </script>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About AntherLink | who we are and how we work</title>
 <meta name="description" content="AntherLink is a Lahore-based studio founded by Muhammad Abdullah and Sher-Ali in 2026, building websites, software, and automation for businesses worldwide.">
-<link rel="canonical" href="https://antherlink.vercel.app/about.html">
+<link rel="canonical" href="https://antherlink.tech/about.html">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AntherLink">
 <meta property="og:title" content="About AntherLink">
 <meta property="og:description" content="Who we are and how AntherLink works with clients.">
-<meta property="og:url" content="https://antherlink.vercel.app/about.html">
-<meta property="og:image" content="https://antherlink.vercel.app/images/og-image.png">
+<meta property="og:url" content="https://antherlink.tech/about.html">
+<meta property="og:image" content="https://antherlink.tech/images/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="About AntherLink">
 <meta name="twitter:description" content="Who we are and how AntherLink works with clients.">
-<meta name="twitter:image" content="https://antherlink.vercel.app/images/og-image.png">
+<meta name="twitter:image" content="https://antherlink.tech/images/og-image.png">
 
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/images/favicon-32.png" sizes="32x32">
@@ -50,7 +50,7 @@
       <img src="/images/mark.png" alt="" width="452" height="373">
       Anther<span class="link-part">Link</span>
     </a>
-    <nav class="primary-nav" aria-label="Primary">
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary">
       <a href="/#services">Services</a>
       <a href="/#work">Work</a>
       <a href="/about.html" aria-current="page">About</a>
@@ -59,7 +59,7 @@
     </nav>
     <div class="nav-actions">
       <a href="/contact.html" class="btn btn-primary">Start a project</a>
-      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
       </button>
     </div>
@@ -77,18 +77,39 @@
   </div>
 
   <section>
-    <div class="wrap prose">
-      <h2>How we started</h2>
-      <p>AntherLink was founded by Muhammad Abdullah and Sher-Ali, officially starting January 1, 2026, out of Lahore, Pakistan. The team works remotely and takes on projects for businesses starting out online as well as ones already running a site that no longer fits what they've grown into.</p>
+    <div class="wrap">
+      <div class="prose">
+        <h2>How we started</h2>
+        <p>AntherLink was founded by Muhammad Abdullah and Sher-Ali, officially starting January 1, 2026, out of Lahore, Pakistan. The team works remotely and takes on projects for businesses starting out online as well as ones already running a site that no longer fits what they've grown into.</p>
 
-      <h2>What we work on</h2>
-      <p>Most projects fall into one or more of six areas: custom websites and software, AI automation, UI/UX design, 3D and product visuals, video editing, and lead generation with ads. We'd rather do fewer things well for a client than hand off a generic package.</p>
+        <h2>Meet the team</h2>
+        <div class="team-grid">
+          <article class="team-card">
+            <img src="/images/founder-muhammad-abdullah.jpeg" alt="Muhammad Abdullah, Founder of AntherLink" width="800" height="800" loading="lazy">
+            <div class="team-card-body">
+              <h3>Muhammad Abdullah</h3>
+              <p>Founder</p>
+            </div>
+          </article>
 
-      <h2>Where we work</h2>
-      <p>We're starting with clients in the USA, UAE, UK, Canada, Europe, Oman, China, Japan, Qatar, Saudi Arabia, Indonesia, Australia, and Pakistan, and plan to take on more countries as the studio grows.</p>
+          <article class="team-card">
+            <img src="/images/cofounder-sher-ali.png" alt="Sher-Ali, Co-Founder of AntherLink" width="800" height="800" loading="lazy">
+            <div class="team-card-body">
+              <h3>Sher-Ali</h3>
+              <p>Co-Founder</p>
+            </div>
+          </article>
+        </div>
 
-      <h2>Where we're headed</h2>
-      <p>AntherLink is a young studio. We're currently working toward formal registration as a private limited company with Pakistan's Securities and Exchange Commission (SECP). Until that's complete, AntherLink operates as a founder-led team rather than a registered company. See our <a href="/terms.html">terms</a> for what that means for client agreements right now.</p>
+        <h2>What we work on</h2>
+        <p>Most projects fall into one or more of six areas: custom websites and software, AI automation, UI/UX design, 3D and product visuals, video editing, and lead generation with ads. We'd rather do fewer things well for a client than hand off a generic package.</p>
+
+        <h2>Where we work</h2>
+        <p>We take on clients in the USA, UAE, UK, Canada, Oman, China, Japan, Qatar, Saudi Arabia, Indonesia, Australia, and Pakistan, as well as across Europe, and plan to add more countries as the studio grows.</p>
+
+        <h2>Where we're headed</h2>
+        <p>AntherLink is a young studio. We're currently working toward formal registration as a private limited company with Pakistan's Securities and Exchange Commission (SECP). Until that's complete, AntherLink operates as a founder-led team rather than a registered company. See our <a href="/terms.html">terms</a> for what that means for client agreements right now.</p>
+      </div>
     </div>
   </section>
 
@@ -108,7 +129,7 @@
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-top">
-         <div class="footer-brand">
+      <div class="footer-brand">
         <a href="/" class="logo" aria-label="AntherLink home">
           <img src="/images/mark.png" alt="" width="452" height="373">
           Anther<span class="link-part">Link</span>
